@@ -1,4 +1,3 @@
-# Flashing Container-based Android ROM 
 
 Flashing CBA (Container-based Android) images on Pixel XL is quite simple, nothing different from the [essential AOSP ROM images installation](https://source.android.com/setup/running), conceptually, you can follow the following steps to flash CBS images
 
